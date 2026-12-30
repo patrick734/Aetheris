@@ -1,0 +1,28 @@
+{
+  "asset": "0x0200C29006150606B650577BBE7B6248F58470c1",
+  "vault": {
+    "name": "Aetheris USDT0 Vault",
+    "symbol": "aerUSDT0"
+  },
+  "roles": {
+    "admin": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+    "agent": "0x70997970C51812dc3A010C7d01b50e0d17dc79C8",
+    "guardian": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266"
+  },
+  "strategyDelay": 172800,
+  "limits": {
+    "depositCap": 250000000000,
+    "maxMoveBps": 5000,
+    "minIdleBps": 1000,
+    "minInterval": 3600
+  },
+  "fee": {
+    "performanceBps": 0,
+    "recipient": "0x0000000000000000000000000000000000000000"
+  },
+  "tydro": {
+    "pool": "0x2816cf15F6d2A220E789aA011D5EE4eB6c47FEbA",
+    "aUSDT0": "0x99cBF1Ff4527675Ed3301671105C9F7748fb8a04",
+    "maxBps": 9000
+  }
+}
