@@ -1,0 +1,22 @@
+{
+  "name": "aetheris-agent",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "tsx src/run.ts",
+    "once": "tsx src/run.ts --once",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.25.0",
+    "viem": "^2.58.18",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.18",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
+  }
+}

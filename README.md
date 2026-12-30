@@ -8,7 +8,7 @@ Strategy vaults on [Ink](https://inkonchain.com). Deposit USDT0 once; an agent w
 | --- | --- |
 | `AetherisVault` (USDT0, ERC-4626) | **Live on Ink** at `0xB571AB12c263f72C9b7E8c5fdDe8c2058B64E775` (block 65173189). |
 | Stable Lending (`AaveV3Adapter` on Tydro) | Deployed at `0xBbF0ec464a5835a3413a8351C41A78A27fD3B8af` and proposed; can be added from 1 Jan 2027 23:00 UTC. |
-| Agent software (drives the agent wallet) | Not built yet. No agent wallet is set; the admin grants `AGENT_ROLE` when it exists. |
+| Agent software (drives the agent wallet) | Built and rehearsed on a mainnet fork ([agent/](agent/)). Not running yet: no agent wallet has `AGENT_ROLE`. |
 | Delta-neutral, funding farming (Nado), leveraged yield, hard-asset baskets (xStocks, Lustre) | Planned. No contracts. |
 | $AER token | Launches on hookit.fun; not live. Staking / fee sharing / governance: planned. |
 | Site (`web/`) | Landing, vault app (deposit, withdraw, allocation, strategies, decision log, limits), points, terms. |

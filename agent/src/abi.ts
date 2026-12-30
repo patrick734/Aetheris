@@ -1,0 +1,36 @@
+import { parseAbi } from "viem";
+
+export const vaultAbi = parseAbi([
+  "struct Decision { uint64 time; uint8 action; uint8 strategy; address by; uint128 amount; uint128 totalAssetsAfter; uint128 sharePriceAfter; string reason; }",
+  "struct Pending { address adapter; uint16 maxBps; uint64 readyAt; bool done; }",
+  "function AGENT_ROLE() view returns (bytes32)",
+  "function hasRole(bytes32 role, address account) view returns (bool)",
+  "function asset() view returns (address)",
+  "function totalAssets() view returns (uint256)",
+  "function idle() view returns (uint256)",
+  "function liquidity() view returns (uint256)",
+  "function sharePrice() view returns (uint256)",
+  "function maxMoveBps() view returns (uint16)",
+  "function minIdleBps() view returns (uint16)",
+  "function minInterval() view returns (uint32)",
+  "function lastAllocation() view returns (uint64)",
+  "function paused() view returns (bool)",
+  "function strategyCount() view returns (uint256)",
+  "function strategy(uint256 id) view returns (address adapter, string name, uint16 maxBps, bool active, uint256 assets, uint256 available, uint256 capacity)",
+  "function pendingCount() view returns (uint256)",
+  "function pending(uint256 id) view returns (Pending)",
+  "function decisionCount() view returns (uint256)",
+  "function decision(uint256 index) view returns (Decision)",
+  "function allocate(uint256 id, uint256 assets, string reason)",
+  "function deallocate(uint256 id, uint256 assets, string reason)",
+  "error IsPaused()",
+  "error BadStrategy()",
+  "error TooLarge()",
+  "error TooSoon()",
+  "error OverStrategyCap()",
+  "error BelowIdleBuffer()",
+  "error ReasonTooLong()",
+  "error AccessControlUnauthorizedAccount(address account, bytes32 neededRole)",
+]);
+
+export const adapterAbi = parseAbi(["function supplyRate() view returns (uint256)"]);
