@@ -25,7 +25,8 @@ contract Deploy is Script {
         address admin = a(".roles.admin");
         address agent = a(".roles.agent");
         address guardian = a(".roles.guardian");
-        require(admin != address(0) && agent != address(0) && guardian != address(0), "set roles in the config");
+        require(admin != address(0) && guardian != address(0), "set admin and guardian in the config");
+        // The agent may be left as zero and granted later: vault.grantRole(vault.AGENT_ROLE(), agent).
         require(agent != admin, "the agent needs its own wallet");
 
         vm.startBroadcast();
@@ -60,6 +61,7 @@ contract Deploy is Script {
         vm.writeJson(json, path);
         console2.log("AetherisVault", address(vault));
         console2.log("TydroAdapter ", address(lend));
+        if (agent == address(0)) console2.log("No agent yet: the admin grants AGENT_ROLE once the agent wallet exists.");
         console2.log("Strategy proposed; addStrategy(0) opens it after", u(".strategyDelay"), "seconds. Wrote", path);
     }
 }
