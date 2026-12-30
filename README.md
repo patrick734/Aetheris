@@ -6,14 +6,24 @@ Strategy vaults on [Ink](https://inkonchain.com). Deposit USDT0 once; an agent w
 
 | Part | State |
 | --- | --- |
-| `AetherisVault` (USDT0, ERC-4626) | Written, unit + fuzz tested, rehearsed on an Ink fork. Not deployed. |
-| Stable Lending (`AaveV3Adapter` on Tydro) | Written, tested against the real Tydro market on an Ink fork. Not deployed. |
-| Agent software (drives the agent wallet) | Not built yet. The contract role and its limits exist. |
+| `AetherisVault` (USDT0, ERC-4626) | **Live on Ink** at `0xB571AB12c263f72C9b7E8c5fdDe8c2058B64E775` (block 65173189). |
+| Stable Lending (`AaveV3Adapter` on Tydro) | Deployed at `0xBbF0ec464a5835a3413a8351C41A78A27fD3B8af` and proposed; can be added from 1 Jan 2027 23:00 UTC. |
+| Agent software (drives the agent wallet) | Not built yet. No agent wallet is set; the admin grants `AGENT_ROLE` when it exists. |
 | Delta-neutral, funding farming (Nado), leveraged yield, hard-asset baskets (xStocks, Lustre) | Planned. No contracts. |
 | $AER token | Launches on hookit.fun; not live. Staking / fee sharing / governance: planned. |
 | Site (`web/`) | Landing, vault app (deposit, withdraw, allocation, strategies, decision log, limits), points, terms. |
 
 **Tydro note:** Tydro's USDT0 market is at its supply cap (550M USDT0) at the time of writing, so the lending strategy can't take new money until Tydro raises the cap or suppliers withdraw. The vault handles this: the allocation is refused and the money stays idle. The site shows the room left, live.
+
+### Mainnet addresses (Ink, 57073)
+
+| Contract / role | Address |
+| --- | --- |
+| AetherisVault (`aerUSDT0`) | `0xB571AB12c263f72C9b7E8c5fdDe8c2058B64E775` |
+| Tydro lending adapter | `0xBbF0ec464a5835a3413a8351C41A78A27fD3B8af` |
+| Admin and guardian | `0x44f91c7480e634b083c4Ed8ade0765Dc18f9fE3b` |
+| Agent | not set yet |
+| Asset (USDT0) | `0x0200C29006150606B650577BBE7B6248F58470c1` |
 
 ## How the agent is bounded
 
