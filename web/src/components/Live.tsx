@@ -67,3 +67,35 @@ export function AgentFeed({ limit = 6 }: { limit?: number }) {
     </div>
   );
 }
+
+/** Small live readout in the hero's corner, read from Ink. */
+export function Readout() {
+  const { vault: v, market: m } = useData();
+  return (
+    <div className="label space-y-1.5 text-right leading-none">
+      <div>
+        <span className="mr-2 inline-block h-1.5 w-1.5 bg-up align-middle" />
+        Live · Ink
+      </div>
+      <div>
+        Tydro USDT0 APY <span className="text-ink">{m ? pct(aprToApy(m.supplyApr)) : "…"}</span>
+      </div>
+      <div>
+        Agent decisions <span className="text-ink">{v ? v.decisionCount : v === null ? "—" : "…"}</span>
+      </div>
+    </div>
+  );
+}
+
+/** Tydro's live USDT0 rate, in a bracketed box. */
+export function TydroBox() {
+  const { market: m } = useData();
+  return (
+    <div className="brackets w-full max-w-xs border border-edge p-8 text-center">
+      <div className="label">Tydro USDT0 supply APY</div>
+      <div className="display num mt-4 text-6xl">{m ? pct(aprToApy(m.supplyApr)) : "…"}</div>
+      <div className="label mt-4">{m ? (m.room === null ? "No supply cap" : m.room > 0 ? `${usd(m.room, 0)} room left` : "Market full · at its cap") : "Reading Ink"}</div>
+      <p className="mt-4 text-xs leading-relaxed text-mute">Live from Tydro. The market&apos;s rate, not a vault return.</p>
+    </div>
+  );
+}
