@@ -1,6 +1,6 @@
 # Aetheris
 
-Strategy vaults on [Ink](https://inkonchain.com). Deposit USDT0 once; an agent wallet moves it between approved strategies inside limits written into the vault contract, and every move is stored on-chain with its reason. Token: **$AER**, launching on [hookit.fun](https://hookit.fun) (date not set). X: [@AetherisOnInk](https://x.com/AetherisOnInk).
+Strategy vaults on [Ink](https://inkonchain.com). Deposit USDT0 once; an agent wallet moves it between approved strategies inside limits written into the vault contract, and every move is stored on-chain with its reason. Token: **$AER**, launching on [hookit.fun](https://hookit.fun) (date not set). X: [@AetherisOnInk](https://x.com/AetherisOnInk). Site: [aetherison.ink](https://aetherison.ink).
 
 ## Status
 

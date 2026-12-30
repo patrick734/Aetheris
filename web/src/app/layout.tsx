@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   title: { default: "Aetheris · Strategy vaults on Ink", template: "%s · Aetheris" },
   description,
   openGraph: { title: "Aetheris", description, url: "/", siteName: "Aetheris", type: "website" },
-  twitter: { card: "summary_large_image", title: "Aetheris", description },
+  twitter: { card: "summary_large_image", title: "Aetheris", description, site: "@AetherisOnInk", creator: "@AetherisOnInk" },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
