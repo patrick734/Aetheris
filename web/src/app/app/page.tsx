@@ -273,7 +273,7 @@ function Trade() {
       </div>
       <TxNote state={state} />
       <p className="mt-4 text-xs leading-relaxed text-mute">
-        Shares rise and fall with the strategies; a loss in a strategy lowers the share price. {v.decisions[0] ? `Last agent move ${stamp(v.decisions[0].time)}.` : ""}
+        The share price is the vault's value per share. {v.decisions[0] ? `Last agent move ${stamp(v.decisions[0].time)}.` : ""}
       </p>
     </div>
   );

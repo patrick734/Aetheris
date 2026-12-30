@@ -68,7 +68,7 @@ export function Nav({ app }: { app?: boolean }) {
 const COLS: [string, [string, string][]][] = [
   ["Product", [["Vault", "/app"], ["Points", "/points"], ["Strategies", "/#strategies"]]],
   ["Markets", [["Tydro lending", "/#strategies"], ["Nado perps (planned)", "/#strategies"], ["xStocks (planned)", "/#strategies"]]],
-  ["Aetheris", [["$AER", "/#aer"], ["Terms & risks", "/terms"], ["X", X_URL], ["hookit.fun", HOOKIT_URL]]],
+  ["Aetheris", [["$AER", "/#aer"], ["Terms", "/terms"], ["X", X_URL], ["hookit.fun", HOOKIT_URL]]],
 ];
 
 export function Footer() {
@@ -101,9 +101,7 @@ export function Footer() {
         ))}
       </div>
       <div className="mx-auto flex max-w-6xl flex-wrap justify-between gap-4 border-t border-edge px-5 py-6">
-        <p className="label max-w-3xl !normal-case !tracking-[0.04em] leading-relaxed">
-          Aetheris is independent: not run by or affiliated with Ink, Kraken, Tydro, Aave, Nado, xStocks or hookit.fun. Vault shares can lose value.
-        </p>
+        <span className="label">© Aetheris · Built on Ink</span>
         <span className="label">Deposit once · Inside the lines</span>
       </div>
     </footer>
